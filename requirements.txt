@@ -1,0 +1,60 @@
+# ── Core ──────────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+pydantic==2.7.1
+pydantic-settings==2.2.1
+
+# ── PDF / Image parsing ───────────────────────────────────────────────────────
+# unstructured 0.14+ supports Python 3.12; extras provide PDF/image backends
+unstructured[pdf,image]>=0.16.6,<0.23
+pdfminer.six==20231228
+pdf2image==1.17.0
+pytesseract==0.3.10
+Pillow>=10.3.0
+opencv-python-headless>=4.9.0.80
+
+# ── LlamaIndex (semantic chunking) ────────────────────────────────────────────
+llama-index-core>=0.10.37,<0.13
+llama-index-embeddings-openai>=0.1.11,<0.4
+
+# ── Vector store ──────────────────────────────────────────────────────────────
+chromadb>=0.5.0,<0.6
+
+# ── BM25 ──────────────────────────────────────────────────────────────────────
+rank-bm25==0.2.2
+
+# ── Reranking ─────────────────────────────────────────────────────────────────
+sentence-transformers>=2.7.0,<4
+# torch 2.4+ has first-class MPS support on Apple Silicon M2
+torch>=2.3.0
+
+# ── LLM clients ───────────────────────────────────────────────────────────────
+openai>=1.30.1,<2
+ollama>=0.2.1
+httpx>=0.27.0
+
+# ── Evaluation ────────────────────────────────────────────────────────────────
+ragas>=0.1.9,<0.3
+datasets>=2.19.1
+langchain-openai>=0.1.8,<0.4
+langchain-community>=0.2.1,<0.4
+
+# ── Tracing ───────────────────────────────────────────────────────────────────
+langsmith>=0.1.60,<0.3
+langchain-core>=0.2.3,<0.4
+
+# ── API ───────────────────────────────────────────────────────────────────────
+fastapi>=0.111.0,<0.120
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+sse-starlette>=2.1.0
+aiofiles>=23.2.1
+
+# ── UI ────────────────────────────────────────────────────────────────────────
+streamlit>=1.34.0
+plotly>=5.21.0
+requests>=2.31.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+numpy>=1.26.4,<3
+tiktoken>=0.7.0
+tqdm>=4.66.4
